@@ -4,6 +4,12 @@ This repository is a **pattern-first interview curriculum**, not just a
 collection of solutions. The goal is to learn how to recognize a problem,
 derive the solution, explain the invariant, and then implement it cleanly.
 
+For detailed question-by-question explanations, visual dry runs, debugging
+checkpoints, and Java solutions, start with the
+[complete DSA directory index](src/DSA/README.md). It links to separate guides
+for arrays and strings, Agoda, JPMC, DP, linked lists, stacks, and every other
+DSA-related directory.
+
 ## How to study every problem
 
 Do not read the solution first. For each class, use this loop:
