@@ -34,6 +34,12 @@ For every iteration, track:
 
 The most important rule is to understand what each variable means **before and after** an iteration. The code becomes much easier to debug once the invariant is clear.
 
+## Scala versions
+
+The complete P01-P100 set is also available as beginner-oriented Scala
+examples. Start with the [Scala guide and source folder](scala/README.md) to
+learn the language constructs alongside the same DSA patterns.
+
 ---
 
 # P01 - Palindrome Number
