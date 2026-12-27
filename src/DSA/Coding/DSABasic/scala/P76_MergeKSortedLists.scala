@@ -1,6 +1,7 @@
 package DSA.Coding.DSABasic.scala
 
 import scala.collection.mutable
+import scala.math.Ordered.orderingToOrdered
 
 /*
  * DSA BASIC P76: MERGE K SORTED LISTS
@@ -11,9 +12,8 @@ import scala.collection.mutable
 object P76_MergeKSortedLists {
   def mergeKLists(lists: Array[ListNode]): ListNode = {
     // Ordering describes heap priority; reverse makes PriorityQueue a min-heap.
-    val queue = mutable.PriorityQueue.empty[ListNode](
-      Ordering.by[ListNode, Int](_.value).reverse
-    )
+    val queue = mutable.PriorityQueue.empty[ListNode](using Ordering.by[ListNode, Int](_.value).reverse)
+
     lists.foreach(node => if (node != null) queue.enqueue(node))
 
     val dummy = new ListNode()
